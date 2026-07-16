@@ -63,6 +63,13 @@ Requirements: JDK 17+, Android SDK (compileSdk 34, build-tools 34.0.0).
 
 Opening the project in **Android Studio** and pressing Run also works.
 
+### Build a signed APK in CI
+
+No local Android SDK? Build a **signed release APK** with GitHub Actions instead: push a version
+tag (e.g. `v1.0`) and the [`Build Release APK`](.github/workflows/release-apk.yml) workflow builds
+it and attaches it to a GitHub Release. See **[RELEASING.md](RELEASING.md)** for the one-time
+keystore + secrets setup.
+
 ## Test
 
 The core logic has JVM unit tests that run without the Android SDK:
