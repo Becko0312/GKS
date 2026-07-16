@@ -1,0 +1,5 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. Actual Compose colors come from the Compose theme; this theme only
+         needs to be a Material3 theme so the Activity has sensible system-bar defaults. -->
+    <style name="Theme.KoreanVisa" parent="android:Theme.Material.Light.NoActionBar" />
+</resources>

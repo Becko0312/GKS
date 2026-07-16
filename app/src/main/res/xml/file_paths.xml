@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths>
+    <!-- Generated PDFs are written here and shared via FileProvider. -->
+    <files-path name="exports" path="exports/" />
+    <cache-path name="cache" path="/" />
+</paths>

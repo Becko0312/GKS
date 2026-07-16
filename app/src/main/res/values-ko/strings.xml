@@ -1,0 +1,24 @@
+<resources>
+    <string name="app_name">한국 비자 (D-2)</string>
+    <string name="home_title">한국 사증발급신청</string>
+    <string name="home_subtitle">VISA APPLICATION FORM · 외국인 유학생용 (D-2)</string>
+    <string name="home_start_new">새 신청서 작성</string>
+    <string name="home_continue">저장된 임시저장 계속하기</string>
+    <string name="home_load_example">예시 불러오기 (샘플 학생)</string>
+    <string name="home_about">앱 정보</string>
+
+    <string name="action_back">이전</string>
+    <string name="action_next">다음</string>
+    <string name="action_review">검토</string>
+    <string name="action_export">PDF 내보내기</string>
+    <string name="action_save">임시저장</string>
+    <string name="action_edit">수정</string>
+
+    <string name="review_title">검토 및 내보내기</string>
+    <string name="review_complete">모든 필수 항목이 작성되었습니다</string>
+    <string name="review_incomplete">%1$d개 항목을 확인해야 합니다</string>
+    <string name="export_success">PDF가 생성되었습니다</string>
+    <string name="draft_saved">임시저장되었습니다</string>
+
+    <string name="about_body">이 앱은 외국인 유학생이 대한민국 사증발급신청서(출입국관리법 시행규칙 별지 제17호서식)를 작성하도록 돕습니다. 비공식 보조 도구이며, 반드시 대한민국 비자포털(www.visa.go.kr)에서 요건을 확인하세요. 입력한 정보는 기기에만 저장됩니다.</string>
+</resources>
